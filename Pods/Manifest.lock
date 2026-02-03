@@ -1,0 +1,25 @@
+PODS:
+  - razorpay-core-pod (1.0.4)
+  - razorpay-customui-pod (2.1.2):
+    - razorpay-core-pod (~> 1.0.4)
+  - razorpay-pod (1.5.0):
+    - razorpay-core-pod
+
+DEPENDENCIES:
+  - razorpay-customui-pod
+  - razorpay-pod
+
+SPEC REPOS:
+  trunk:
+    - razorpay-core-pod
+    - razorpay-customui-pod
+    - razorpay-pod
+
+SPEC CHECKSUMS:
+  razorpay-core-pod: a5ee92704a114e9468436dcba9d9b6222f6d9899
+  razorpay-customui-pod: 7c6bf63372f68b5f4f21f5b63870a93a55ab3302
+  razorpay-pod: f634f1b8397eb54d547f25d35291f679545ddf17
+
+PODFILE CHECKSUM: 864d4923c16a680c3ae94aec04a75b1ce8bebe04
+
+COCOAPODS: 1.16.2

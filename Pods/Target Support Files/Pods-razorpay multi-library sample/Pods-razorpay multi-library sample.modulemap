@@ -1,0 +1,6 @@
+framework module Pods_razorpay_multi_library_sample {
+  umbrella header "Pods-razorpay multi-library sample-umbrella.h"
+
+  export *
+  module * { export * }
+}

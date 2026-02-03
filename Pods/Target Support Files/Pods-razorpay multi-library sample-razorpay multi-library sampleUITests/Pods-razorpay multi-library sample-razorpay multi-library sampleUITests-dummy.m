@@ -1,0 +1,5 @@
+#import <Foundation/Foundation.h>
+@interface PodsDummy_Pods_razorpay_multi_library_sample_razorpay_multi_library_sampleUITests : NSObject
+@end
+@implementation PodsDummy_Pods_razorpay_multi_library_sample_razorpay_multi_library_sampleUITests
+@end

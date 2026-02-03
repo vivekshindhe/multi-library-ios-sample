@@ -6,6 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		06D04A412F31F3710057BCDC /* Razorpay.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06D04A3D2F31F3710057BCDC /* Razorpay.xcframework */; };
+		06D04A432F31F3710057BCDC /* RazorpayCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06D04A3E2F31F3710057BCDC /* RazorpayCore.xcframework */; };
+		06D04A452F31F3710057BCDC /* RazorpayCustom.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06D04A3F2F31F3710057BCDC /* RazorpayCustom.xcframework */; };
+		06D04A472F31F3710057BCDC /* RazorpayStandard.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06D04A402F31F3710057BCDC /* RazorpayStandard.xcframework */; };
+		34ECEECEDACE83DA27A9D701 /* Pods_razorpay_multi_library_sample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4FD85A02C3BD05BB2D0BC853 /* Pods_razorpay_multi_library_sample.framework */; };
+		702456533EDB07384E38F112 /* Pods_razorpay_multi_library_sample_razorpay_multi_library_sampleUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7EBD6DC8E40C38326AADC744 /* Pods_razorpay_multi_library_sample_razorpay_multi_library_sampleUITests.framework */; };
+		D0EBC29B32D75182CFAF8DEE /* Pods_razorpay_multi_library_sampleTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D274D41F64BD315B8AA70F7 /* Pods_razorpay_multi_library_sampleTests.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		06D049992F31E5300057BCDC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +37,19 @@
 		06D049822F31E52E0057BCDC /* razorpay multi-library sample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "razorpay multi-library sample.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		06D049982F31E5300057BCDC /* razorpay multi-library sampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "razorpay multi-library sampleTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		06D049A22F31E5300057BCDC /* razorpay multi-library sampleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "razorpay multi-library sampleUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		06D04A3D2F31F3710057BCDC /* Razorpay.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:3J5MJT3GNL:Razorpay Software Private Limited"; lastKnownFileType = wrapper.xcframework; name = Razorpay.xcframework; path = "Pods/razorpay-core-pod/Pod/core/Razorpay.xcframework"; sourceTree = "<group>"; };
+		06D04A3E2F31F3710057BCDC /* RazorpayCore.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:3J5MJT3GNL:Razorpay Software Private Limited"; lastKnownFileType = wrapper.xcframework; name = RazorpayCore.xcframework; path = "Pods/razorpay-core-pod/Pod/core/RazorpayCore.xcframework"; sourceTree = "<group>"; };
+		06D04A3F2F31F3710057BCDC /* RazorpayCustom.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:3J5MJT3GNL:Razorpay Software Private Limited"; lastKnownFileType = wrapper.xcframework; name = RazorpayCustom.xcframework; path = "Pods/razorpay-customui-pod/Pod/RazorpayCustom.xcframework"; sourceTree = "<group>"; };
+		06D04A402F31F3710057BCDC /* RazorpayStandard.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = RazorpayStandard.xcframework; path = "Pods/razorpay-pod/Pod/RazorpayStandard.xcframework"; sourceTree = "<group>"; };
+		4FD85A02C3BD05BB2D0BC853 /* Pods_razorpay_multi_library_sample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_razorpay_multi_library_sample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4FE6691F12B9DC43CD959D0E /* Pods-razorpay multi-library sample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-razorpay multi-library sample.debug.xcconfig"; path = "Target Support Files/Pods-razorpay multi-library sample/Pods-razorpay multi-library sample.debug.xcconfig"; sourceTree = "<group>"; };
+		5A32DFC75F7A131D17014401 /* Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.release.xcconfig"; path = "Target Support Files/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.release.xcconfig"; sourceTree = "<group>"; };
+		6DDDFC56EF816EA45A82ED53 /* Pods-razorpay multi-library sampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-razorpay multi-library sampleTests.release.xcconfig"; path = "Target Support Files/Pods-razorpay multi-library sampleTests/Pods-razorpay multi-library sampleTests.release.xcconfig"; sourceTree = "<group>"; };
+		78A810255D773F5FEA209038 /* Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.debug.xcconfig"; path = "Target Support Files/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		7D274D41F64BD315B8AA70F7 /* Pods_razorpay_multi_library_sampleTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_razorpay_multi_library_sampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7EBD6DC8E40C38326AADC744 /* Pods_razorpay_multi_library_sample_razorpay_multi_library_sampleUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_razorpay_multi_library_sample_razorpay_multi_library_sampleUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9E53CC834EFE58641AF1DE4 /* Pods-razorpay multi-library sampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-razorpay multi-library sampleTests.debug.xcconfig"; path = "Target Support Files/Pods-razorpay multi-library sampleTests/Pods-razorpay multi-library sampleTests.debug.xcconfig"; sourceTree = "<group>"; };
+		B83A08525C97B5617360B227 /* Pods-razorpay multi-library sample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-razorpay multi-library sample.release.xcconfig"; path = "Target Support Files/Pods-razorpay multi-library sample/Pods-razorpay multi-library sample.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -50,11 +73,15 @@
 		};
 		06D0499B2F31E5300057BCDC /* razorpay multi-library sampleTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = "razorpay multi-library sampleTests";
 			sourceTree = "<group>";
 		};
 		06D049A52F31E5300057BCDC /* razorpay multi-library sampleUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = "razorpay multi-library sampleUITests";
 			sourceTree = "<group>";
 		};
@@ -65,6 +92,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				06D04A472F31F3710057BCDC /* RazorpayStandard.xcframework in Frameworks */,
+				06D04A452F31F3710057BCDC /* RazorpayCustom.xcframework in Frameworks */,
+				06D04A432F31F3710057BCDC /* RazorpayCore.xcframework in Frameworks */,
+				06D04A412F31F3710057BCDC /* Razorpay.xcframework in Frameworks */,
+				34ECEECEDACE83DA27A9D701 /* Pods_razorpay_multi_library_sample.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,6 +104,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D0EBC29B32D75182CFAF8DEE /* Pods_razorpay_multi_library_sampleTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +112,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				702456533EDB07384E38F112 /* Pods_razorpay_multi_library_sample_razorpay_multi_library_sampleUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -92,6 +126,8 @@
 				06D0499B2F31E5300057BCDC /* razorpay multi-library sampleTests */,
 				06D049A52F31E5300057BCDC /* razorpay multi-library sampleUITests */,
 				06D049832F31E52E0057BCDC /* Products */,
+				A375A520C2F60FB90B0483C3 /* Pods */,
+				1B9A414DD5C9B41B96D2E543 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -105,6 +141,33 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		1B9A414DD5C9B41B96D2E543 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				06D04A3D2F31F3710057BCDC /* Razorpay.xcframework */,
+				06D04A3E2F31F3710057BCDC /* RazorpayCore.xcframework */,
+				06D04A3F2F31F3710057BCDC /* RazorpayCustom.xcframework */,
+				06D04A402F31F3710057BCDC /* RazorpayStandard.xcframework */,
+				4FD85A02C3BD05BB2D0BC853 /* Pods_razorpay_multi_library_sample.framework */,
+				7EBD6DC8E40C38326AADC744 /* Pods_razorpay_multi_library_sample_razorpay_multi_library_sampleUITests.framework */,
+				7D274D41F64BD315B8AA70F7 /* Pods_razorpay_multi_library_sampleTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A375A520C2F60FB90B0483C3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				4FE6691F12B9DC43CD959D0E /* Pods-razorpay multi-library sample.debug.xcconfig */,
+				B83A08525C97B5617360B227 /* Pods-razorpay multi-library sample.release.xcconfig */,
+				78A810255D773F5FEA209038 /* Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.debug.xcconfig */,
+				5A32DFC75F7A131D17014401 /* Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.release.xcconfig */,
+				A9E53CC834EFE58641AF1DE4 /* Pods-razorpay multi-library sampleTests.debug.xcconfig */,
+				6DDDFC56EF816EA45A82ED53 /* Pods-razorpay multi-library sampleTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -112,9 +175,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 06D049AB2F31E5300057BCDC /* Build configuration list for PBXNativeTarget "razorpay multi-library sample" */;
 			buildPhases = (
+				F5A5CD36B86B7C497C8800C4 /* [CP] Check Pods Manifest.lock */,
 				06D0497E2F31E52E0057BCDC /* Sources */,
 				06D0497F2F31E52E0057BCDC /* Frameworks */,
 				06D049802F31E52E0057BCDC /* Resources */,
+				BA960088186723EE76202F73 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -124,8 +189,6 @@
 				06D049842F31E52E0057BCDC /* razorpay multi-library sample */,
 			);
 			name = "razorpay multi-library sample";
-			packageProductDependencies = (
-			);
 			productName = "razorpay multi-library sample";
 			productReference = 06D049822F31E52E0057BCDC /* razorpay multi-library sample.app */;
 			productType = "com.apple.product-type.application";
@@ -134,6 +197,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 06D049B02F31E5300057BCDC /* Build configuration list for PBXNativeTarget "razorpay multi-library sampleTests" */;
 			buildPhases = (
+				74607230436D6E557AFFF7A9 /* [CP] Check Pods Manifest.lock */,
 				06D049942F31E5300057BCDC /* Sources */,
 				06D049952F31E5300057BCDC /* Frameworks */,
 				06D049962F31E5300057BCDC /* Resources */,
@@ -147,8 +211,6 @@
 				06D0499B2F31E5300057BCDC /* razorpay multi-library sampleTests */,
 			);
 			name = "razorpay multi-library sampleTests";
-			packageProductDependencies = (
-			);
 			productName = "razorpay multi-library sampleTests";
 			productReference = 06D049982F31E5300057BCDC /* razorpay multi-library sampleTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -157,9 +219,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 06D049B32F31E5300057BCDC /* Build configuration list for PBXNativeTarget "razorpay multi-library sampleUITests" */;
 			buildPhases = (
+				A2824832DA526E1239601DF3 /* [CP] Check Pods Manifest.lock */,
 				06D0499E2F31E5300057BCDC /* Sources */,
 				06D0499F2F31E5300057BCDC /* Frameworks */,
 				06D049A02F31E5300057BCDC /* Resources */,
+				83ECCE81F778FDE5DEFEF984 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -170,8 +234,6 @@
 				06D049A52F31E5300057BCDC /* razorpay multi-library sampleUITests */,
 			);
 			name = "razorpay multi-library sampleUITests";
-			packageProductDependencies = (
-			);
 			productName = "razorpay multi-library sampleUITests";
 			productReference = 06D049A22F31E5300057BCDC /* razorpay multi-library sampleUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -244,6 +306,109 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		74607230436D6E557AFFF7A9 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-razorpay multi-library sampleTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		83ECCE81F778FDE5DEFEF984 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A2824832DA526E1239601DF3 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-razorpay multi-library sample-razorpay multi-library sampleUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BA960088186723EE76202F73 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-razorpay multi-library sample/Pods-razorpay multi-library sample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-razorpay multi-library sample/Pods-razorpay multi-library sample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-razorpay multi-library sample/Pods-razorpay multi-library sample-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F5A5CD36B86B7C497C8800C4 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-razorpay multi-library sample-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		06D0497E2F31E52E0057BCDC /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -284,12 +449,14 @@
 /* Begin XCBuildConfiguration section */
 		06D049AC2F31E5300057BCDC /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4FE6691F12B9DC43CD959D0E /* Pods-razorpay multi-library sample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 3J5MJT3GNL;
+				DEVELOPMENT_TEAM = G8Q97SMY56;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "razorpay multi-library sample/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -316,12 +483,14 @@
 		};
 		06D049AD2F31E5300057BCDC /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B83A08525C97B5617360B227 /* Pods-razorpay multi-library sample.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 3J5MJT3GNL;
+				DEVELOPMENT_TEAM = G8Q97SMY56;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "razorpay multi-library sample/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -469,6 +638,7 @@
 		};
 		06D049B12F31E5300057BCDC /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A9E53CC834EFE58641AF1DE4 /* Pods-razorpay multi-library sampleTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -491,6 +661,7 @@
 		};
 		06D049B22F31E5300057BCDC /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6DDDFC56EF816EA45A82ED53 /* Pods-razorpay multi-library sampleTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -513,6 +684,7 @@
 		};
 		06D049B42F31E5300057BCDC /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 78A810255D773F5FEA209038 /* Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -533,6 +705,7 @@
 		};
 		06D049B52F31E5300057BCDC /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5A32DFC75F7A131D17014401 /* Pods-razorpay multi-library sample-razorpay multi-library sampleUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
